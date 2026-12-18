@@ -2400,3 +2400,82 @@ body:has([data-dialog][aria-hidden="false"]) [data-scroll-to-top] {
   transform: translateY(-1px);
 }
 .opacity-60 { opacity: 0.6; }
+
+/* 23. Quick View & Modal Mobile Scroll Fix */
+[data-dialog-id="quick-view-popup"] > [data-dialog-panel] {
+  max-height: 90vh;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto !important;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+[data-dialog-id="quick-view-popup"] [data-quick-view-root],
+[data-dialog-id="quick-view-popup"] [data-quick-view-root] > * {
+  min-width: 0;
+}
+
+[data-dialog-id="quick-edit-cart"] > [data-dialog-panel] {
+  max-height: 90vh;
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto !important;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 1.5rem;
+}
+
+@media (max-width: 639px) {
+  [data-dialog-id="quick-view-popup"] {
+    padding: 0.75rem !important;
+  }
+
+  [data-dialog-id="quick-view-popup"] > [data-dialog-panel] {
+    max-height: calc(100dvh - 1.5rem);
+    padding: 1rem !important;
+    border-radius: 1rem !important;
+  }
+
+  [data-dialog-id="quick-view-popup"] > [data-dialog-panel] > button[data-dialog-close] {
+    position: sticky !important;
+    top: 0 !important;
+    inset-inline-end: auto !important;
+    inset-block-start: auto !important;
+    float: right;
+    margin-bottom: -2.25rem;
+    z-index: 40;
+  }
+
+  [data-dialog-id="quick-view-popup"] .h-81\.25 {
+    height: 13.5rem !important;
+  }
+
+  [data-dialog-id="quick-view-popup"] [data-quick-view-thumb-button] {
+    height: 3.25rem !important;
+    width: 4.25rem !important;
+  }
+
+  [data-dialog-id="quick-view-popup"] [data-quick-view-root] {
+    gap: 1rem !important;
+  }
+
+  [data-dialog-id="quick-edit-cart"] {
+    padding: 0.75rem !important;
+  }
+
+  [data-dialog-id="quick-edit-cart"] > [data-dialog-panel] {
+    max-height: calc(100dvh - 1.5rem);
+  }
+
+  [data-dialog-id="quick-edit-cart"] > [data-dialog-panel] > button[data-dialog-close] {
+    position: sticky !important;
+    top: 0.65rem !important;
+    inset-inline-end: auto !important;
+    inset-block-start: auto !important;
+    float: right;
+    margin-right: 0.65rem;
+    margin-bottom: -2.5rem;
+  }
+}
