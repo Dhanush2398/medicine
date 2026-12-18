@@ -1046,9 +1046,9 @@
 									<i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
 									Send a Message
 								</a>
-								<a href="#order-tracker" class="inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-white px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-brand-50">
-									<i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-									Track Order / Check PIN
+								<a href="#support-faq" class="inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-white px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-brand-50">
+									<i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+									Browse FAQs
 								</a>
 							</div>
 						</div>
@@ -1071,12 +1071,12 @@
 		<section class="py-10 lg:py-14" aria-label="Support options">
 			<div class="container">
 				<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-					<a href="#order-tracker" class="group rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all hover:-translate-y-0.5 hover:border-primary/40">
+					<a href="#support-form" class="group rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all hover:-translate-y-0.5 hover:border-primary/40">
 						<span class="flex size-12 items-center justify-center rounded-full bg-brand-200 text-primary transition-colors group-hover:bg-primary group-hover:text-white">
 							<i class="fa-solid fa-truck-fast text-lg" aria-hidden="true"></i>
 						</span>
-						<h3 class="mbs-4 text-base font-bold text-black">Track Discreet Order</h3>
-						<p class="mbs-1 text-sm text-gray-500">Check live courier dispatch &amp; Indian PIN code delivery timeline.</p>
+						<h3 class="mbs-4 text-base font-bold text-black">Discreet Order Help</h3>
+						<p class="mbs-1 text-sm text-gray-500">Get direct assistance with courier dispatch &amp; plain-box delivery.</p>
 					</a>
 
 					<a href="tel:+919820451200" class="group rounded-2xl border border-gray-200 bg-white p-6 shadow-card transition-all hover:-translate-y-0.5 hover:border-primary/40">
@@ -1172,35 +1172,36 @@
 						</form>
 					</div>
 
-					<!-- Right Column: Order & PIN Code Checker + Care Info -->
+					<!-- Right Column: Pharmacy Desk + Care Guarantees -->
 					<div class="space-y-6 lg:col-span-5">
-						<div id="order-tracker" class="rounded-2xl border-2 border-primary bg-white p-6 shadow-card">
+						<div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-card space-y-4">
 							<div class="flex items-center gap-2.5">
 								<span class="flex size-9 items-center justify-center rounded-full bg-brand-200 text-primary">
-									<i class="fa-solid fa-box-open" aria-hidden="true"></i>
+									<i class="fa-solid fa-hospital" aria-hidden="true"></i>
 								</span>
 								<div>
-									<h3 class="text-lg font-bold text-black">Order &amp; Indian PIN Checker</h3>
-									<p class="text-xs text-gray-500">Check parcel dispatch or PIN serviceability</p>
+									<h3 class="text-base font-bold text-black">VigorRx Care Desk</h3>
+									<p class="text-xs text-gray-500">Direct Bengaluru pharmacy support</p>
 								</div>
 							</div>
-
-							<form class="mbs-4 space-y-3" data-pin-track-form>
-								<input type="text" name="track_input" placeholder="Enter 6-digit PIN (e.g. 400001) or Order ID (VRX-10482)" class="h-11 w-full rounded-full border border-gray-200 bg-gray-50 px-4 text-sm text-black outline-none focus:border-primary focus:bg-white" data-pin-track-input>
-								<button type="submit" class="inline-flex h-10.5 w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-semibold text-white shadow-card hover:bg-brand-500">
-									<i class="fa-solid fa-magnifying-glass text-xs" aria-hidden="true"></i>
-									Check Delivery Status
-								</button>
-							</form>
-
-							<div class="mbs-4 hidden rounded-xl border border-gray-200 bg-brand-50/70 p-4 text-xs leading-relaxed text-gray-700" data-pin-track-result role="status" aria-live="polite"></div>
-
-							<div class="mbs-4 flex flex-wrap gap-1.5 text-[11px] font-semibold">
-								<button type="button" data-quick-pin="400001" class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1 text-gray-600 hover:border-primary hover:text-primary">Mumbai (400001)</button>
-								<button type="button" data-quick-pin="110001" class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1 text-gray-600 hover:border-primary hover:text-primary">Delhi (110001)</button>
-								<button type="button" data-quick-pin="560001" class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1 text-gray-600 hover:border-primary hover:text-primary">Bengaluru (560001)</button>
-								<button type="button" data-quick-pin="VRX-10482" class="rounded-full border border-gray-200 bg-gray-50 px-3 py-1 text-gray-600 hover:border-primary hover:text-primary">Sample Order VRX-10482</button>
-							</div>
+							<ul class="space-y-2.5 text-sm text-gray-600">
+								<li class="flex items-center gap-2.5">
+									<i class="fa-solid fa-location-dot text-primary w-4 text-center" aria-hidden="true"></i>
+									<span>100 Feet Road, Indiranagar, Bengaluru</span>
+								</li>
+								<li class="flex items-center gap-2.5">
+									<i class="fa-solid fa-phone text-primary w-4 text-center" aria-hidden="true"></i>
+									<a href="tel:+919820451200" class="font-semibold text-black hover:text-primary">+91 98204 51200 (Toll-Free)</a>
+								</li>
+								<li class="flex items-center gap-2.5">
+									<i class="fa-solid fa-envelope text-primary w-4 text-center" aria-hidden="true"></i>
+									<a href="mailto:care@vigorrx.in" class="font-semibold text-primary hover:underline">care@vigorrx.in</a>
+								</li>
+								<li class="flex items-center gap-2.5">
+									<i class="fa-solid fa-clock text-primary w-4 text-center" aria-hidden="true"></i>
+									<span>Mon &ndash; Sun, 9:00 AM &ndash; 6:00 PM IST</span>
+								</li>
+							</ul>
 						</div>
 
 						<div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-card space-y-4">
@@ -1313,7 +1314,7 @@
 							<li><a href="index.html#video-guide" class="hover:text-primary">Dosage &amp; Safety Guide</a></li>
 							<li><a href="login.html" class="hover:text-primary">My Account</a></li>
 							<li><button type="button" data-dialog-open="mini-cart-drawer" class="hover:text-primary">View Cart &amp; Refills</button></li>
-							<li><a href="support.html#order-tracker" class="hover:text-primary">Discreet Shipping &amp; Tracking</a></li>
+							<li><a href="support.html#support-faq" class="hover:text-primary">Discreet Shipping &amp; Tracking</a></li>
 							<li><a href="index.html#best-deals" class="hover:text-primary">Pack Pricing &amp; Savings</a></li>
 							<li><a href="index.html#reviews" class="hover:text-primary">Verified Buyer Reviews</a></li>
 						</ul>
@@ -6782,44 +6783,6 @@
 					successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 				});
 			}
-
-			var trackForm = document.querySelector('[data-pin-track-form]');
-			var trackInput = document.querySelector('[data-pin-track-input]');
-			var trackResult = document.querySelector('[data-pin-track-result]');
-
-			function showTrackResult(val) {
-				if (!trackResult) return;
-				var v = (val || '').trim();
-				if (!v) {
-					trackResult.innerHTML = '<p class="font-semibold text-primary">Please enter a 6-digit Indian PIN code (e.g. 400001) or Order ID (e.g. VRX-10482).</p>';
-				} else if (/^\d{6}$/.test(v)) {
-					trackResult.innerHTML =
-						'<p class="font-bold text-black"><i class="fa-solid fa-circle-check text-green me-1.5"></i>Discreet Delivery Available for PIN ' + v + '</p>' +
-						'<p class="mbs-1">Standard Discreet Parcel: <strong>1&ndash;2 Business Days (FREE over ₹60)</strong></p>' +
-						'<p>Priority Express Courier: <strong>Next-Day Dispatch (₹49)</strong></p>';
-				} else {
-					trackResult.innerHTML =
-						'<p class="font-bold text-black"><i class="fa-solid fa-truck-fast text-primary me-1.5"></i>Order ' + v.toUpperCase() + ' &mdash; Packed &amp; Ready for Discreet Dispatch</p>' +
-						'<p class="mbs-1">Carrier: Express Discreet Courier &bull; Plain Sealed Box</p>' +
-						'<p>Estimated Arrival: <strong>Tomorrow by 8:00 PM</strong></p>';
-				}
-				trackResult.classList.remove('hidden');
-			}
-
-			if (trackForm && trackInput) {
-				trackForm.addEventListener('submit', function (e) {
-					e.preventDefault();
-					showTrackResult(trackInput.value);
-				});
-			}
-
-			document.querySelectorAll('[data-quick-pin]').forEach(function (btn) {
-				btn.addEventListener('click', function () {
-					var val = btn.getAttribute('data-quick-pin') || '';
-					if (trackInput) trackInput.value = val;
-					showTrackResult(val);
-				});
-			});
 		})();
 	</script>
 
