@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+	
+
+<head>
+		<meta charset="UTF-8">
+	
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Authentic Viagra (Sildenafil Citrate) 25mg, 50mg, and 100mg tablets, Fast-Melt chewables, and Oral Jelly with discreet sealed delivery.">
+		<meta name="robots" content="index,follow">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="VigorRx — Viagra Tablets Pharmacy">
+		<meta property="og:description" content="Shop authentic Viagra 25mg, 50mg, and 100mg tablets online with discreet express shipping.">
+		<meta name="twitter:card" content="summary_large_image">
+		<title>Login — VigorRx Pharmacy</title>
+		<link rel="stylesheet" href="assets/css/fonts.css">
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+		<link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+		<script defer src="assets/js/swiper-bundle.min.js"></script>
+		<script defer src="assets/js/main.js"></script>
+		<link rel="stylesheet" href="assets/css/style.css">
+		<link rel="stylesheet" href="assets/css/vigorrx.css">
+	</head>
+	<body class="bg-brand-50 viagra-bg-pattern text-gray-600 min-h-screen">
+		<main id="main-content" class="vrx-auth-section">
+			<h1 class="sr-only">Login to VigorRx Pharmacy</h1>
+			<div class="vrx-auth-card">
+				<div class="vrx-auth-card-body">
+					<div class="vrx-auth-topbar">
+						<a href="index.html" class="inline-flex">
+							<img src="assets/images/viagra/logo-dark.png" alt="VigorRx Pharmacy" class="w-30 object-cover">
+						</a>
+						<a href="index.html" class="vrx-back-link">
+							<i class="fa-solid fa-arrow-left text-[10px]" aria-hidden="true"></i>
+							<span>Home</span>
+						</a>
+					</div>
+
+					<h2 class="mbs-6 text-2xl font-bold text-black">Login</h2>
+					<p class="mbs-1 text-xs text-gray-500">Sign in using your registered 10-digit phone number and password.</p>
+
+					<div class="mbs-4 hidden vrx-auth-alert" data-login-alert role="status" aria-live="polite"></div>
+
+					<form class="mbs-5 space-y-4" data-login-form novalidate>
+						<div>
+							<label for="login-phone" class="vrx-field-label">Phone Number <span class="text-primary">*</span></label>
+							<div class="vrx-phone-wrap">
+								<span class="vrx-phone-prefix">🇮🇳 +91</span>
+								<input type="tel" id="login-phone" name="phone" required maxlength="10" inputmode="numeric" autocomplete="tel-national" placeholder="Enter 10-digit phone number" class="vrx-phone-input">
+							</div>
+						</div>
+
+						<div>
+							<div class="flex items-center justify-between gap-2">
+								<label for="login-password" class="vrx-field-label">Password <span class="text-primary">*</span></label>
+								<a href="support.html#support-form" class="mbe-1.5 text-xs font-semibold text-primary hover:underline">Forgot password?</a>
+							</div>
+							<div class="vrx-input-wrap">
+								<i class="fa-regular fa-lock vrx-input-icon" aria-hidden="true"></i>
+								<input type="password" id="login-password" name="password" required autocomplete="current-password" placeholder="Enter your password" class="vrx-input vrx-input--pwd">
+								<button type="button" class="vrx-eye-btn" data-toggle-pwd="login-password" aria-label="Show password">
+									<i class="fa-regular fa-eye" aria-hidden="true"></i>
+								</button>
+							</div>
+						</div>
+
+						<div class="flex items-center justify-between gap-3">
+							<label class="inline-flex cursor-pointer items-center gap-2 text-xs font-medium text-gray-600">
+								<input type="checkbox" checked class="size-4 rounded accent-primary">
+								<span>Stay Logged In</span>
+							</label>
+						</div>
+
+						<button type="submit" class="vrx-auth-submit">
+							<i class="fa-solid fa-right-to-bracket text-sm" aria-hidden="true"></i>
+							<span>Log In</span>
+						</button>
+
+						<p class="text-center text-xs text-gray-500">
+							Don&apos;t have an account? <a href="sign_up.html" class="font-bold text-primary hover:underline">Sign Up</a>
+						</p>
+					</form>
+				</div>
+			</div>
+		</main>
+
+		<script>
+			(function () {
+				document.querySelectorAll('[data-toggle-pwd]').forEach(function (btn) {
+					btn.addEventListener('click', function () {
+						var inp = document.getElementById(btn.getAttribute('data-toggle-pwd'));
+						if (!inp) return;
+						var show = inp.type === 'password';
+						inp.type = show ? 'text' : 'password';
+						btn.innerHTML = show ? '<i class="fa-regular fa-eye-slash" aria-hidden="true"></i>' : '<i class="fa-regular fa-eye" aria-hidden="true"></i>';
+					});
+				});
+
+				var form = document.querySelector('[data-login-form]');
+				var alertBox = document.querySelector('[data-login-alert]');
+				function showAlert(msg, ok) {
+					if (!alertBox) return;
+					alertBox.className = 'mbs-4 vrx-auth-alert ' + (ok ? 'vrx-auth-alert--success' : 'vrx-auth-alert--error');
+					alertBox.innerHTML = msg;
+				}
+
+				try {
+					var saved = JSON.parse(localStorage.getItem('vrx_registered_user') || 'null');
+					if (saved && saved.phone) {
+						var pInp = document.getElementById('login-phone');
+						if (pInp) pInp.value = saved.phone;
+					}
+				} catch (_) {}
+
+				if (form) {
+					form.addEventListener('submit', function (e) {
+						e.preventDefault();
+						var phone = (document.getElementById('login-phone').value || '').replace(/\D/g, '');
+						var pwd = document.getElementById('login-password').value || '';
+
+						if (!/^\d{10}$/.test(phone)) {
+							showAlert('Please enter a valid 10-digit mobile phone number.', false);
+							return;
+						}
+						if (pwd.length < 6) {
+							showAlert('Please enter your password (minimum 6 characters).', false);
+							return;
+						}
+
+						var displayUser = '+91 ' + phone;
+						try {
+							var stored = JSON.parse(localStorage.getItem('vrx_registered_user') || 'null');
+							if (stored && stored.phone === phone && stored.password !== pwd) {
+								showAlert('Incorrect password for phone +91 ' + phone + '. Please try again.', false);
+								return;
+							}
+							if (stored && stored.phone === phone && stored.username) {
+								displayUser = stored.username + ' (+91 ' + phone + ')';
+							}
+							localStorage.setItem('vrx_logged_in_user', displayUser);
+						} catch (_) {}
+
+						showAlert('<strong>Welcome back, ' + displayUser + '!</strong> You are logged in. <a href="products.html" class="underline font-bold">Browse Products &rarr;</a>', true);
+					});
+				}
+			})();
+		</script>
+	</body>
+</html>

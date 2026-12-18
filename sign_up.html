@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+	
+
+<head>
+		<meta charset="UTF-8">
+	
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Authentic Viagra (Sildenafil Citrate) 25mg, 50mg, and 100mg tablets, Fast-Melt chewables, and Oral Jelly with discreet sealed delivery.">
+		<meta name="robots" content="index,follow">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="VigorRx — Viagra Tablets Pharmacy">
+		<meta property="og:description" content="Shop authentic Viagra 25mg, 50mg, and 100mg tablets online with discreet express shipping.">
+		<meta name="twitter:card" content="summary_large_image">
+		<title>Sign Up — VigorRx Pharmacy</title>
+		<link rel="stylesheet" href="assets/css/fonts.css">
+		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+		<link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+		<script defer src="assets/js/swiper-bundle.min.js"></script>
+		<script defer src="assets/js/main.js"></script>
+		<link rel="stylesheet" href="assets/css/style.css">
+		<link rel="stylesheet" href="assets/css/vigorrx.css">
+	</head>
+	<body class="bg-brand-50 viagra-bg-pattern text-gray-600 min-h-screen">
+		<main id="main-content" class="vrx-auth-section">
+			<h1 class="sr-only">Sign Up for VigorRx Pharmacy</h1>
+			<div class="vrx-auth-card vrx-auth-card--wide">
+				<div class="vrx-auth-card-body">
+					<div class="vrx-auth-topbar">
+						<a href="index.html" class="inline-flex">
+							<img src="assets/images/viagra/logo-dark.png" alt="VigorRx Pharmacy" class="w-30 object-cover">
+						</a>
+						<a href="index.html" class="vrx-back-link">
+							<i class="fa-solid fa-arrow-left text-[10px]" aria-hidden="true"></i>
+							<span>Home</span>
+						</a>
+					</div>
+
+					<h2 class="mbs-6 text-2xl font-bold text-black">Sign Up</h2>
+					<p class="mbs-1 text-xs text-gray-500">
+						Create your account below. <strong class="text-primary">Your phone number is used as your login.</strong>
+					</p>
+
+					<div class="mbs-4 hidden vrx-auth-alert" data-signup-alert role="status" aria-live="polite"></div>
+
+					<form class="mbs-5 space-y-4" data-signup-form novalidate>
+						<div class="vrx-form-grid-2">
+							<div>
+								<label for="su-username" class="vrx-field-label">Username <span class="text-primary">*</span></label>
+								<div class="vrx-input-wrap">
+									<i class="fa-regular fa-user vrx-input-icon" aria-hidden="true"></i>
+									<input type="text" id="su-username" name="username" required autocomplete="username" placeholder="e.g. rahul_sharma" class="vrx-input">
+								</div>
+							</div>
+							<div>
+								<label for="su-email" class="vrx-field-label">Email <span class="text-primary">*</span></label>
+								<div class="vrx-input-wrap">
+									<i class="fa-regular fa-envelope vrx-input-icon" aria-hidden="true"></i>
+									<input type="email" id="su-email" name="email" required autocomplete="email" placeholder="you@example.com" class="vrx-input">
+								</div>
+							</div>
+						</div>
+
+						<div>
+							<div class="flex items-center justify-between gap-2">
+								<label for="su-phone" class="vrx-field-label">Phone Number (Used as Login) <span class="text-primary">*</span></label>
+								<span class="mbe-1.5 rounded-full bg-brand-200 px-2 py-0.5 text-[10px] font-bold text-primary">Login ID</span>
+							</div>
+							<div class="vrx-phone-wrap">
+								<span class="vrx-phone-prefix">🇮🇳 +91</span>
+								<input type="tel" id="su-phone" name="phone" required maxlength="10" inputmode="numeric" autocomplete="tel-national" placeholder="Enter 10-digit phone number" class="vrx-phone-input">
+							</div>
+						</div>
+
+						<div class="vrx-form-grid-2">
+							<div>
+								<label for="su-password" class="vrx-field-label">Password <span class="text-primary">*</span></label>
+								<div class="vrx-input-wrap">
+									<i class="fa-regular fa-lock vrx-input-icon" aria-hidden="true"></i>
+									<input type="password" id="su-password" name="password" required minlength="6" autocomplete="new-password" placeholder="Min. 6 characters" class="vrx-input vrx-input--pwd">
+									<button type="button" class="vrx-eye-btn" data-toggle-pwd="su-password" aria-label="Show password">
+										<i class="fa-regular fa-eye" aria-hidden="true"></i>
+									</button>
+								</div>
+							</div>
+							<div>
+								<label for="su-confirm-password" class="vrx-field-label">Confirm Password <span class="text-primary">*</span></label>
+								<div class="vrx-input-wrap">
+									<i class="fa-regular fa-shield-check vrx-input-icon" aria-hidden="true"></i>
+									<input type="password" id="su-confirm-password" name="confirm_password" required minlength="6" autocomplete="new-password" placeholder="Re-enter password" class="vrx-input vrx-input--pwd">
+									<button type="button" class="vrx-eye-btn" data-toggle-pwd="su-confirm-password" aria-label="Show confirm password">
+										<i class="fa-regular fa-eye" aria-hidden="true"></i>
+									</button>
+								</div>
+							</div>
+						</div>
+
+						<p class="hidden text-xs font-semibold" data-pwd-match-msg></p>
+
+						<button type="submit" class="vrx-auth-submit">
+							<i class="fa-solid fa-user-plus text-sm" aria-hidden="true"></i>
+							<span>Sign Up</span>
+						</button>
+
+						<p class="text-center text-xs text-gray-500">
+							Already have an account? <a href="login.html" class="font-bold text-primary hover:underline">Log In</a>
+						</p>
+					</form>
+				</div>
+			</div>
+		</main>
+
+		<script>
+			(function () {
+				document.querySelectorAll('[data-toggle-pwd]').forEach(function (btn) {
+					btn.addEventListener('click', function () {
+						var inp = document.getElementById(btn.getAttribute('data-toggle-pwd'));
+						if (!inp) return;
+						var show = inp.type === 'password';
+						inp.type = show ? 'text' : 'password';
+						btn.innerHTML = show ? '<i class="fa-regular fa-eye-slash" aria-hidden="true"></i>' : '<i class="fa-regular fa-eye" aria-hidden="true"></i>';
+					});
+				});
+
+				var pwdInp = document.getElementById('su-password');
+				var confInp = document.getElementById('su-confirm-password');
+				var matchMsg = document.querySelector('[data-pwd-match-msg]');
+
+				function checkMatch() {
+					if (!pwdInp || !confInp || !matchMsg) return;
+					var p1 = pwdInp.value;
+					var p2 = confInp.value;
+					if (!p2) {
+						matchMsg.classList.add('hidden');
+						return;
+					}
+					matchMsg.classList.remove('hidden');
+					if (p1 === p2) {
+						matchMsg.textContent = '✓ Passwords match';
+						matchMsg.style.color = '#15803d';
+					} else {
+						matchMsg.textContent = '✕ Passwords do not match';
+						matchMsg.style.color = '#b91c1c';
+					}
+				}
+
+				if (pwdInp) pwdInp.addEventListener('input', checkMatch);
+				if (confInp) confInp.addEventListener('input', checkMatch);
+
+				var form = document.querySelector('[data-signup-form]');
+				var alertBox = document.querySelector('[data-signup-alert]');
+				function showAlert(msg, ok) {
+					if (!alertBox) return;
+					alertBox.className = 'mbs-4 vrx-auth-alert ' + (ok ? 'vrx-auth-alert--success' : 'vrx-auth-alert--error');
+					alertBox.innerHTML = msg;
+				}
+
+				if (form) {
+					form.addEventListener('submit', function (e) {
+						e.preventDefault();
+						var username = (document.getElementById('su-username').value || '').trim();
+						var email = (document.getElementById('su-email').value || '').trim();
+						var phone = (document.getElementById('su-phone').value || '').replace(/\D/g, '');
+						var pwd = pwdInp ? pwdInp.value : '';
+						var conf = confInp ? confInp.value : '';
+
+						if (username.length < 3) {
+							showAlert('Please enter a username (at least 3 characters).', false);
+							return;
+						}
+						if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+							showAlert('Please enter a valid email address.', false);
+							return;
+						}
+						if (!/^\d{10}$/.test(phone)) {
+							showAlert('Please enter a valid 10-digit phone number (used as your login).', false);
+							return;
+						}
+						if (pwd.length < 6) {
+							showAlert('Password must be at least 6 characters long.', false);
+							return;
+						}
+						if (pwd !== conf) {
+							showAlert('Password and Confirm Password do not match.', false);
+							return;
+						}
+
+						try {
+							localStorage.setItem('vrx_registered_user', JSON.stringify({
+								username: username,
+								email: email,
+								phone: phone,
+								password: pwd
+							}));
+						} catch (_) {}
+
+						showAlert('<strong>Account created for ' + username + '!</strong> Use phone <strong>+91 ' + phone + '</strong> to log in. <a href="login.html" class="underline font-bold">Go to Login &rarr;</a>', true);
+						form.reset();
+						if (matchMsg) matchMsg.classList.add('hidden');
+					});
+				}
+			})();
+		</script>
+	</body>
+</html>
