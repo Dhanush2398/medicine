@@ -1,0 +1,22 @@
+{
+  "name": "VigorRx Pharmacy",
+  "short_name": "VigorRx",
+  "description": "Authentic Viagra & Sildenafil tablets dispatched discreetly.",
+  "icons": [
+    {
+      "src": "assets/images/viagra/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/viagra/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#e21c70",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
